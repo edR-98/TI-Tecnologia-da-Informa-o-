@@ -5,11 +5,11 @@
 > O projeto é fictício, mas plausível para implantação num ambiente real — no qual é o objetivo do curso.
 >
 >
-> Isto levou tempo e não foi fácil, pois não apenas pesquisei como elaborar uma documentação apropriada, mas também compreender e aplicar todas as tecnicalidades envolvidas no projeto lógico (rede) e no projeto físico (local, planta baixa, etc.). Mesmo sendo uma experiência difícil e ao mesmo tempo divertida, no final deu tudo certo e aprendi muita coisa e guardo isso com muito orgulho. 😁
+> Isto levou tempo e não foi fácil, pois não apenas pesquisei como elaborar uma documentação apropriada, mas também compreender e aplicar todas as tecnicalidades envolvidas no projeto lógico (rede) e no projeto físico (local, planta baixa, etc.).
 >
 > Para o projeto lógico, foi utlizado o app Cisco Packet Tracer. As imagens do projeto original juntamente com o .pkt se encontram na pasta [project-assets](./project-assets/). Para desenhos da planta baixa eu utilizei o [Microsoft Visio](https://www.microsoft.com/en-us/microsoft-365/visio).
 >
-> E sim - o nome do hotel é uma referência á musica "Hotel Califórnia", feita pelo Eagles na década de 70.
+
 
 ---
 
