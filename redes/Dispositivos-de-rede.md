@@ -213,4 +213,4 @@ Na prática, eles se complementam:
 
 ---
 
-*Documentação criada para fins de estudo e referência pessoal.*
+
