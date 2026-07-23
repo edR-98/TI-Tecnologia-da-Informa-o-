@@ -1,29 +1,29 @@
+<div align="center">
 
 
-<h1 align="center">🖥️ Meu repositório de TI</h1>
+# 🖥️ Meu repositório sobre TI
 
-<p align="center">
-  <em>Documentação prática de tudo que já aprendi, aprendo, resolvo e aplico na área de Tecnologia da Informação.</em><br>
-  
-</p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Em_andamento-blue?style=flat" />
-  <img src="https://img.shields.io/badge/Foco-Suporte_%7C_Redes_%7C_Seguran%C3%A7a-1BA0D7?style=flat" />
-</p> 
+![Status](https://img.shields.io/badge/Status-Em_andamento-blue?style=flat)
+![Foco](https://img.shields.io/badge/Foco-Suporte_%7C_Redes_%7C_Seguran%C3%A7a-1BA0D7?style=flat)
 
 ---
 
-<h2 align="center">📌 Sobre este repositório </h2>
+## 📌 Sobre este repositório
 
- <p align ="center">  Este repositório é um registro do meu aprendizado em TI. Aqui você encontrará documentações que escrevi sobre problemas reais, soluções aplicadas, boas práticas e estudos organizados. </p> 
- 
+Este repositório é um registro do meu aprendizado em TI. Aqui você encontrará documentações que escrevi sobre problemas reais, soluções aplicadas, boas práticas e estudos organizados com um foco em suporte e infraestrutura.
 
+</div>
 
 ---
-<h2 align="center"> 📂 Estrutura do Repositório </h2>
 
+<div align="center">
 
+## 📂 Estrutura do Repositório
+
+A estrutura do repositório é simples: todo conteúdo se encontra dentro da [pasta raiz](https://github.com/edR-98/TI). Tópicos como [redes](), [troubleshooting](), [scripts]() ou outro qualquer relacionado a TI se encontrarão em pastas subsequentes. 
+
+</div>
 
 ```
 📁 TI/
@@ -43,14 +43,16 @@ ________________________________________________________________________________
 
 ---
 
-<h2 align="center"> 📖 Conteúdo Disponível </p>
+<div align="center">
 
- <h3 align="center"> 
-    <a href="./troubleshooting/troubleshooting.md"> 🛠️ Troubleshooting - Minha Base de Conhecimento & Documentação; </a>
+## 📖 Conteúdo Disponível
 
-  <h3 align="center"> 
-    <a href="./troubleshooting/OSI-troubleshooting.md"> 🪛 Troubleshooting - Solução de Problemas com Raciocínio no Modelo OSI; </a>
+</div>
 
-  <h3 align="center"> 
-    <a href="./redes/hotel-california-project/hotel-california-project.md"> 🌐 Redes - Projeto de Infraestrutura de Rede - Hotel Califórnia</a>
+- ### Troubleshooting
+    - #### [🛠️ Troubleshooting - Minha Base de Conhecimento & Documentação](https://github.com/edR-98/TI/blob/main/troubleshooting/troubleshooting.md)
 
+    - #### [🪛 Troubleshooting - Solução de Problemas com Raciocínio no Modelo OSI](https://github.com/edR-98/TI/blob/main/troubleshooting/OSI-troubleshooting.md)
+
+- ### Redes
+    - #### [🌐 Redes - Projeto de Infraestrutura de Rede - Hotel Califórnia](https://github.com/edR-98/TI/blob/main/redes/hotel-california-project/hotel-california-project.md)
