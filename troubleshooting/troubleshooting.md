@@ -1,15 +1,15 @@
 <h1 align="center"> 🖥️ Minha Base de Conhecimento / Documentação </h1>
 
-<p align="center"> Criei esse arquivo em Markdown/HTML com a intenção de demonstrar meus conhecimentos em TI e exemplificar como desenvolver uma documentação simples, clara e de fácil entendimento. Essas qualidades são muito úteis não apenas em ambientes corporativos, mas também pessoalmente ou outros que venham ter os mesmos problemas. </p>
+<p align="center"> Criei esse arquivo em Markdown/HTML com a intenção de demonstrar meus conhecimentos em TI e exemplificar como desenvolver uma documentação simples, clara e de fácil entendimento. Essas qualidades são muito úteis não apenas em ambientes corporativos, mas também pessoalmente ou outros que venham a sofrer dos mesmos problemas. </p>
 
 <h2 align="center">  Tabela de Conteúdos </h2>
 
 <p align="center">
-  <a href="#-índice-de-problemas">📋 Índice de Problemas</a> •
-  <a href="#-modelo-de-documentação">📋 Modelo de documentação</a> •
-  <a href="#-boas-práticas-de-documentação">💡 Boas práticas de documentação</a> •
-  <a href="#-como-escrever-uma-documentação-voltada-para-solução-de-problemas">📝 Como escrever uma documentação</a> •
-  <a href="#-boas-práticas-para-ordem-de-serviço-ou-chamados-tickets">💎 Boas práticas para chamados</a>
+  <a href="#--índice-de-problemas-">📋 Índice de Problemas</a> •
+  <a href="#--modelo-de-documentação-">📋 Modelo de documentação</a> •
+  <a href="#--boas-práticas-de-documentação-">💡 Boas práticas de documentação</a> •
+  <a href="#--como-escrever-uma-documentação-voltada-para-solução-de-problemas-">📝 Como escrever uma documentação</a> •
+  <a href="#--boas-práticas-para-ordem-de-serviço-ou-chamados-tickets-">💎 Boas práticas para chamados</a>
 </p>
   
 ---
@@ -74,7 +74,7 @@ Cabo de energia solto, tomada com defeito, fonte de alimentação (PSU) com falh
 Realize verificações periódicas de hardware; use um nobreak (UPS) para proteção contra surtos de energia.
 
 <p align="center">
-<a href="#-minha-base-de-conhecimento--documentação"> ⬆️ Voltar ao início </a>
+<a href="#-️-minha-base-de-conhecimento--documentação-"> ⬆️ Voltar ao início </a>
 </p>
 
 ---
@@ -110,7 +110,7 @@ Cabo desconectado, IP mal configurado, pilha de rede corrompida ou DNS incorreto
 Use IPs estáticos para desktops em funções críticas; mantenha os drivers de rede atualizados.
 
 <p align="center">
-<a href="#-minha-base-de-conhecimento--documentação"> ⬆️ Voltar ao início </a>
+<a href="#-️-minha-base-de-conhecimento--documentação-"> ⬆️ Voltar ao início </a>
 </p>
 
 ---
@@ -146,7 +146,7 @@ Serviço *Spooler* travado, trabalhos pendentes bloqueando a fila, impressora pa
 Defina o IP das impressoras como estático/reservado no DHCP para evitar mudanças de endereço.
 
 <p align="center">
-<a href="#-minha-base-de-conhecimento--documentação"> ⬆️ Voltar ao início </a>
+<a href="#-️-minha-base-de-conhecimento--documentação-"> ⬆️ Voltar ao início </a>
 </p>
 
 ---
@@ -181,7 +181,7 @@ Usuário esqueceu as credenciais; nenhuma dica de senha foi configurada.
 Incentive o uso de gerenciadores de senha; configure perguntas de segurança; documente procedimentos de recuperação.
 
 <p align="center">
-<a href="#-minha-base-de-conhecimento--documentação"> ⬆️ Voltar ao início </a>
+<a href="#-️-minha-base-de-conhecimento--documentação-"> ⬆️ Voltar ao início </a>
 </p>
 
 ---
@@ -217,7 +217,7 @@ Alto uso de CPU/RAM, disco cheio, muitos programas ativos na inicialização, ma
 Agende manutenção mensal; aplique políticas de uso de disco; execute varreduras regulares de antivírus.
 
 <p align="center">
-<a href="#-minha-base-de-conhecimento--documentação"> ⬆️ Voltar ao início </a>
+<a href="#-️-minha-base-de-conhecimento--documentação-"> ⬆️ Voltar ao início </a>
 </p>
 
 ---
@@ -255,7 +255,7 @@ Conflito de driver, RAM com falha, arquivos de sistema corrompidos ou superaquec
 Mantenha drivers e Windows atualizados; monitore temperaturas do hardware; evite drivers não oficiais.
 
 <p align="center">
-<a href="#-minha-base-de-conhecimento--documentação"> ⬆️ Voltar ao início </a>
+<a href="#-️-minha-base-de-conhecimento--documentação-"> ⬆️ Voltar ao início </a>
 </p>
 
 ---
@@ -292,7 +292,7 @@ Conta *AD* expirada/bloqueada, máquina fora de sincronia com o domínio ou cred
 Configure políticas de bloqueio de conta; use alertas do AD para tentativas de login repetidas com falha.
 
 <p align="center">
-<a href="#-minha-base-de-conhecimento--documentação"> ⬆️ Voltar ao início </a>
+<a href="#-️-minha-base-de-conhecimento--documentação-"> ⬆️ Voltar ao início </a>
 </p>
 
 ---
@@ -329,7 +329,7 @@ Perfil do Outlook corrompido, configurações de servidor incorretas, caixa de e
 Configure alertas de tamanho de caixa de entrada; treine usuários em arquivamento; use o SaRA preventivamente.
 
 <p align="center">
-<a href="#-minha-base-de-conhecimento--documentação"> ⬆️ Voltar ao início </a>
+<a href="#-️-minha-base-de-conhecimento--documentação-"> ⬆️ Voltar ao início </a>
 </p>
 
 ---
@@ -366,7 +366,7 @@ Instalação corrompida, dependências ausentes (Visual C++, .NET) ou problemas 
 Mantenha uma lista de softwares aprovados; mantenha as dependências atualizadas via gerenciamento de patches.
 
 <p align="center">
-<a href="#-minha-base-de-conhecimento--documentação"> ⬆️ Voltar ao início </a>
+<a href="#-️-minha-base-de-conhecimento--documentação-"> ⬆️ Voltar ao início </a>
 </p>
 
 ---
@@ -403,7 +403,7 @@ Falha no roteador/modem, queda do provedor (ISP), esgotamento do escopo DHCP ou 
 Configure uma ferramenta de monitoramento de rede (ex: *PRTG, Zabbix*); mantenha o contato do provedor acessível; considere link de internet redundante.
 
 <p align="center">
-<a href="#-minha-base-de-conhecimento--documentação"> ⬆️ Voltar ao início </a>
+<a href="#-️-minha-base-de-conhecimento--documentação-"> ⬆️ Voltar ao início </a>
 </p>
 
 ---
@@ -448,7 +448,7 @@ E-mail de phishing com anexo malicioso, download *drive-by* ou exploração de v
 Implemente backups regulares offline (regra 3-2-1); treine usuários sobre phishing; aplique patches rapidamente; use ferramentas de detecção e resposta em endpoints (EDR).
 
 <p align="center">
-<a href="#-minha-base-de-conhecimento--documentação"> ⬆️ Voltar ao início </a>
+<a href="#-️-minha-base-de-conhecimento--documentação-"> ⬆️ Voltar ao início </a>
 </p>
 
 ---
@@ -485,7 +485,7 @@ Desgaste físico, setores defeituosos, corrupção de firmware ou defeito de fab
 Monitore dados *S.M.A.R.T* com ferramentas automatizadas; aplique políticas de backup; substitua proativamente discos com mais de 5 anos de uso.
 
 <p align="center">
-<a href="#-minha-base-de-conhecimento--documentação"> ⬆️ Voltar ao início </a>
+<a href="#-️-minha-base-de-conhecimento--documentação-"> ⬆️ Voltar ao início </a>
 </p>
 
 ---
@@ -523,7 +523,7 @@ Login/senha incorretos, certificado expirado, firewall bloqueando portas de VPN 
 Automatize a renovação de certificados; mantenha políticas de atualização do cliente VPN; monitore a disponibilidade do gateway VPN.
 
 <p align="center">
-<a href="#-minha-base-de-conhecimento--documentação"> ⬆️ Voltar ao início </a>
+<a href="#-️-minha-base-de-conhecimento--documentação-"> ⬆️ Voltar ao início </a>
 </p>
 
 ---
@@ -562,7 +562,7 @@ Esgotamento de recursos (CPU/RAM/disco), serviço com falha, hardware defeituoso
 Implemente monitoramento de servidor (alertas de CPU, RAM, disco); agende janelas de manutenção regulares; mantenha runbooks documentados.
 
 <p align="center">
-<a href="#-minha-base-de-conhecimento--documentação"> ⬆️ Voltar ao início </a>
+<a href="#-️-minha-base-de-conhecimento--documentação-"> ⬆️ Voltar ao início </a>
 </p>
 
 ---
@@ -599,7 +599,7 @@ Atualizações de SO, drivers desatualizados ou conflitantes, portas USB danific
 2. Tempo de uso degradam periféricos e suas funções - fique de olho ao estado físico de cada um.
 
 <p align="center">
-<a href="#-minha-base-de-conhecimento--documentação"> ⬆️ Voltar ao início </a>
+<a href="#-️-minha-base-de-conhecimento--documentação-"> ⬆️ Voltar ao início </a>
 </p>
 
 ---
@@ -638,7 +638,7 @@ Cabo solto ou mal conectado, cabo conectado na porta errada, GPU iniciada incorr
 5. Em configurações de múltiplos monitores - revise e ajuste as configurações ao remover um deles para não gerar futuros conflitos.
 
 <p align="center">
-<a href="#-minha-base-de-conhecimento--documentação"> ⬆️ Voltar ao início </a>
+<a href="#-️-minha-base-de-conhecimento--documentação-"> ⬆️ Voltar ao início </a>
 </p>
 
 </div>
@@ -670,7 +670,7 @@ Cabo solto ou mal conectado, cabo conectado na porta errada, GPU iniciada incorr
 </div>
 
 <p align="center">
-<a href="#-minha-base-de-conhecimento--documentação"> ⬆️ Voltar ao início </a>
+<a href="#-️-minha-base-de-conhecimento--documentação-"> ⬆️ Voltar ao início </a>
 </p>
 
 ---
@@ -689,7 +689,7 @@ Cabo solto ou mal conectado, cabo conectado na porta errada, GPU iniciada incorr
   6. Adicione palavras-chave relevantes em cada artigo para facilitar a busca.
 
   <p align="center">
-<a href="#-minha-base-de-conhecimento--documentação"> ⬆️ Voltar ao início </a>
+<a href="#-️-minha-base-de-conhecimento--documentação-"> ⬆️ Voltar ao início </a>
 </p>
 
 </div>
@@ -707,7 +707,7 @@ Cabo solto ou mal conectado, cabo conectado na porta errada, GPU iniciada incorr
 </div>
 
 <p align="center">
-<a href="#-minha-base-de-conhecimento--documentação"> ⬆️ Voltar ao início </a>
+<a href="#-️-minha-base-de-conhecimento--documentação-"> ⬆️ Voltar ao início </a>
 </p>
 
 ---
